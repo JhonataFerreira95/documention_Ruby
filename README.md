@@ -1,6 +1,7 @@
 # Documentação Ruby
 
 ## Dependências 
+
 ### Ruby version 3.4.6
 
 ### Gems 
