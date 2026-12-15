@@ -7,6 +7,7 @@
 ### Gems 
 
   - Faker, Roo, Byebug Securerandom, RubyLSP, Pg, ActiveRecord, MongoDB, Redis e json foram utlizadas. 
+
 ## Índice
 
 1. [Introdução](#introdução)
